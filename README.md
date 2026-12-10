@@ -1,9 +1,9 @@
 ## Hi there 👋
 
 🌱 I'm Lucie, and I'm French 🇫🇷 second-year student in engineering school! I focus on software development, so:
-- I learn about software architecture and quality
-- I practice making *REST APIs* using **ASP.NET Core** and **JWT-based authentication**
-- I work on a 2D-game with my dear friend [@Kyrigane](https://github.com/Kyrigane), where we have fun hand-designing every sprite in the game while ~~fighting against~~ developing the game on Unity ✨
+- I learn about *software architecture and quality*,
+- I practice making *REST APIs* using **ASP.NET Core** and **JWT-based authentication**,
+- I work on a 2D-game with my dear friend [@Kyrigane](https://github.com/Kyrigane), where we have fun hand-designing every sprite in the game while ~~fighting against~~ developing the game on Unity. ✨
 
 🧰 As you may have noticed, I *really* enjoy working with the **.NET framework** (as it is the main framework in many of my projects). However, I'm also open to using other languages such as **Java** (with **Spring boot**), or even web-oriented frameworks like **Angular**. As a matter of fact, another course I genuinely enjoy is UI/UX! ✨
 
